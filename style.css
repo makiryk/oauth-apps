@@ -5,3 +5,4 @@ main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
 a { color: var(--link); }
 h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.6em; }
 code { font-size: 0.95em; }
+table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #8884; padding: 6px 8px; text-align: left; vertical-align: top; }
